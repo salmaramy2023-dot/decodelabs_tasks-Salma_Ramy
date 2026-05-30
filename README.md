@@ -1,6 +1,5 @@
-# DecodeLabs Cybersecurity Internship — Batch 2026
-
-A collection of projects completed as part of the DecodeLabs Industrial Training Kit, Cybersecurity Track.
+# decodelabs_tasks
+Decodelabs Cyber Security Internship
 
 ---
 
